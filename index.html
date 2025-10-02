@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jogo da Adivinhação</title>
+  <link rel="stylesheet" href="jogo.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Jogo da Adivinhação</h2>
+    <p>Adivinhe o número entre 0 e 10</p>
+    
+    <div class="input-area">
+      <input type="number" id="palpite" min="0" max="10">
+      <button onclick="verificar()">Enviar</button>
+    </div>
+
+    <p class="resultado" id="resultado"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
